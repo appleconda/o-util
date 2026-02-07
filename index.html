@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Good Morning Iqra Shakir 💖🌅✨</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Comic+Neue:wght@700&family=Fredoka+One&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      overflow-x: hidden;
+      background: linear-gradient(135deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3, #54a0ff, #5f27cd);
+      background-size: 600% 600%;
+      animation: rainbowBg 4s ease infinite;
+      font-family: 'Comic Neue', cursive;
+      cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' style='font-size:28px'><text y='28'>💖</text></svg>"), auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @keyframes rainbowBg {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* MARQUEE BAR */
+    .marquee-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: linear-gradient(90deg, #ff0000, #ff7700, #ffff00, #00ff00, #0000ff, #8b00ff, #ff0000);
+      background-size: 200% 100%;
+      animation: marqueeGradient 2s linear infinite;
+      padding: 8px 0;
+      z-index: 1000;
+      overflow: hidden;
+      white-space: nowrap;
+      font-size: 18px;
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+      font-family: 'Comic Neue', cursive;
+      font-weight: 700;
+    }
+
+    .marquee-bar .marquee-content {
+      display: inline-block;
+      animation: scrollMarquee 10s linear infinite;
+    }
+
+    @keyframes marqueeGradient {
+      0% { background-position: 0% 0%; }
+      100% { background-position: 200% 0%; }
+    }
+
+    @keyframes scrollMarquee {
+      0% { transform: translateX(100vw); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .marquee-bar-bottom {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: linear-gradient(90deg, #ff00ff, #00ffff, #ffff00, #ff00ff);
+      background-size: 200% 100%;
+      animation: marqueeGradient 3s linear infinite;
+      padding: 8px 0;
+      z-index: 1000;
+      overflow: hidden;
+      white-space: nowrap;
+      font-size: 16px;
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+
+    .marquee-bar-bottom .marquee-content {
+      display: inline-block;
+      animation: scrollMarquee 8s linear infinite reverse;
+    }
+
+    /* SUN */
+    .sun {
+      width: 120px;
+      height: 120px;
+      background: radial-gradient(circle, #fff700, #ffaa00);
+      border-radius: 50%;
+      box-shadow: 0 0 60px #ffaa00, 0 0 120px #ff770088, 0 0 200px #ffdd0044;
+      animation: sunPulse 2s ease-in-out infinite, sunSpin 10s linear infinite;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .sun::before {
+      content: '😎';
+      font-size: 60px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    @keyframes sunPulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 60px #ffaa00, 0 0 120px #ff770088; }
+      50% { transform: scale(1.15); box-shadow: 0 0 80px #ffaa00, 0 0 160px #ff770088, 0 0 240px #ffdd0044; }
+    }
+
+    @keyframes sunSpin {
+      0% { filter: hue-rotate(0deg); }
+      100% { filter: hue-rotate(360deg); }
+    }
+
+    /* MAIN TITLE */
+    .title {
+      font-family: 'Fredoka One', cursive;
+      font-size: clamp(2.5rem, 8vw, 5rem);
+      color: white;
+      text-shadow:
+        3px 3px 0 #ff0000,
+        6px 6px 0 #ff7700,
+        9px 9px 0 #ffff00,
+        12px 12px 0 #00ff00,
+        15px 15px 0 #0000ff,
+        18px 18px 0 #8b00ff;
+      animation: titleBounce 0.6s ease infinite alternate, titleRainbow 3s linear infinite;
+      margin-bottom: 10px;
+      letter-spacing: 3px;
+    }
+
+    @keyframes titleBounce {
+      0% { transform: translateY(0) rotate(-2deg); }
+      100% { transform: translateY(-15px) rotate(2deg); }
+    }
+
+    @keyframes titleRainbow {
+      0% { filter: hue-rotate(0deg); }
+      100% { filter: hue-rotate(360deg); }
+    }
+
+    /* NAME */
+    .name {
+      font-family: 'Pacifico', cursive;
+      font-size: clamp(2rem, 10vw, 6rem);
+      background: linear-gradient(45deg, #ff0000, #ff7700, #ffff00, #00ff00, #00ffff, #0000ff, #8b00ff, #ff00ff, #ff0000);
+      background-size: 400% 400%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: nameShimmer 2s linear infinite, nameWobble 1s ease-in-out infinite alternate;
+      margin-bottom: 20px;
+      filter: drop-shadow(3px 3px 6px rgba(0,0,0,0.3));
+    }
+
+    @keyframes nameShimmer {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 400% 50%; }
+    }
+
+    @keyframes nameWobble {
+      0% { transform: rotate(-3deg) scale(1); }
+      100% { transform: rotate(3deg) scale(1.05); }
+    }
+
+    /* CHEESY MESSAGE */
+    .message-box {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      border: 4px dashed #ff69b4;
+      border-radius: 30px;
+      padding: 30px 40px;
+      max-width: 700px;
+      margin: 20px auto;
+      animation: boxFloat 3s ease-in-out infinite, borderRainbow 2s linear infinite;
+      position: relative;
+    }
+
+    @keyframes boxFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes borderRainbow {
+      0% { border-color: #ff0000; }
+      16% { border-color: #ff7700; }
+      33% { border-color: #ffff00; }
+      50% { border-color: #00ff00; }
+      66% { border-color: #0000ff; }
+      83% { border-color: #8b00ff; }
+      100% { border-color: #ff0000; }
+    }
+
+    .message {
+      font-size: clamp(1.2rem, 3vw, 1.8rem);
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+      line-height: 1.6;
+    }
+
+    /* CRINGE QUOTES */
+    .cringe-section {
+      margin: 30px 0;
+    }
+
+    .cringe-quote {
+      font-family: 'Pacifico', cursive;
+      font-size: clamp(1rem, 2.5vw, 1.5rem);
+      color: #fff;
+      text-shadow: 2px 2px 8px rgba(255, 0, 150, 0.6);
+      animation: quoteGlow 1.5s ease-in-out infinite alternate;
+      margin: 15px 0;
+      padding: 10px 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50px;
+      display: inline-block;
+    }
+
+    @keyframes quoteGlow {
+      0% { text-shadow: 2px 2px 8px rgba(255, 0, 150, 0.6); transform: scale(1); }
+      100% { text-shadow: 2px 2px 20px rgba(255, 0, 150, 1), 0 0 40px rgba(255, 200, 0, 0.5); transform: scale(1.05); }
+    }
+
+    /* BIG BUTTON */
+    .love-btn {
+      font-family: 'Fredoka One', cursive;
+      font-size: 1.5rem;
+      padding: 20px 50px;
+      border: none;
+      border-radius: 50px;
+      background: linear-gradient(45deg, #ff6b6b, #ff69b4, #ff1493, #ff6b6b);
+      background-size: 300% 300%;
+      animation: btnGradient 2s ease infinite;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 8px 32px rgba(255, 105, 180, 0.5);
+      transition: all 0.3s ease;
+      margin: 20px 0;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .love-btn:hover {
+      transform: scale(1.1) rotate(2deg);
+      box-shadow: 0 12px 48px rgba(255, 105, 180, 0.8);
+    }
+
+    .love-btn:active {
+      transform: scale(0.95);
+    }
+
+    @keyframes btnGradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* FLOATING EMOJIS */
+    .emoji-rain {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 999;
+      overflow: hidden;
+    }
+
+    .falling-emoji {
+      position: absolute;
+      top: -50px;
+      animation: emojifall linear infinite;
+      font-size: 30px;
+    }
+
+    @keyframes emojifall {
+      0% { transform: translateY(-50px) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(105vh) rotate(720deg); opacity: 0.3; }
+    }
+
+    /* SPARKLE CURSOR TRAIL */
+    .sparkle {
+      position: fixed;
+      pointer-events: none;
+      font-size: 20px;
+      animation: sparkleFade 0.8s ease forwards;
+      z-index: 10000;
+    }
+
+    @keyframes sparkleFade {
+      0% { opacity: 1; transform: scale(1) translateY(0); }
+      100% { opacity: 0; transform: scale(0) translateY(-30px); }
+    }
+
+    /* ROTATING HEARTS RING */
+    .heart-ring {
+      position: relative;
+      width: 200px;
+      height: 200px;
+      margin: 20px auto;
+      animation: heartRingSpin 8s linear infinite;
+    }
+
+    .heart-ring span {
+      position: absolute;
+      font-size: 30px;
+      top: 50%;
+      left: 50%;
+    }
+
+    @keyframes heartRingSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    /* UNDER CONSTRUCTION VIBES */
+    .under-construction {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 15px 0;
+      font-size: 1.2rem;
+      color: #ffff00;
+      text-shadow: 2px 2px 0 #000;
+      animation: blink 0.5s step-end infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    /* VISITOR COUNTER (fake lol) */
+    .visitor-counter {
+      font-family: 'Courier New', monospace;
+      background: #000;
+      color: #00ff00;
+      padding: 10px 20px;
+      border: 2px solid #00ff00;
+      border-radius: 5px;
+      margin: 15px 0;
+      display: inline-block;
+      font-size: 0.9rem;
+      animation: counterGlow 1s ease-in-out infinite alternate;
+    }
+
+    @keyframes counterGlow {
+      0% { box-shadow: 0 0 5px #00ff00; }
+      100% { box-shadow: 0 0 20px #00ff00, 0 0 40px #00ff0044; }
+    }
+
+    /* DANCING LETTERS */
+    .dancing-text span {
+      display: inline-block;
+      animation: dance 0.5s ease-in-out infinite alternate;
+      font-size: clamp(1rem, 2vw, 1.3rem);
+      color: #fff;
+    }
+
+    @keyframes dance {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(-10px) rotate(5deg); }
+    }
+
+    /* PHOTO FRAME (placeholder) */
+    .photo-frame {
+      width: 200px;
+      height: 200px;
+      border: 8px solid;
+      border-image: linear-gradient(45deg, #ff0000, #ff7700, #ffff00, #00ff00, #00ffff, #0000ff, #8b00ff) 1;
+      animation: frameRotate 4s linear infinite;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 80px;
+      margin: 20px auto;
+      background: rgba(255,255,255,0.15);
+    }
+
+    @keyframes frameRotate {
+      0% { border-image: linear-gradient(0deg, #ff0000, #ff7700, #ffff00, #00ff00, #00ffff, #0000ff, #8b00ff) 1; }
+      25% { border-image: linear-gradient(90deg, #ff0000, #ff7700, #ffff00, #00ff00, #00ffff, #0000ff, #8b00ff) 1; }
+      50% { border-image: linear-gradient(180deg, #ff0000, #ff7700, #ffff00, #00ff00, #00ffff, #0000ff, #8b00ff) 1; }
+      75% { border-image: linear-gradient(270deg, #ff0000, #ff7700, #ffff00, #00ff00, #00ffff, #0000ff, #8b00ff) 1; }
+      100% { border-image: linear-gradient(360deg, #ff0000, #ff7700, #ffff00, #00ff00, #00ffff, #0000ff, #8b00ff) 1; }
+    }
+
+    /* GUESTBOOK (fake) */
+    .guestbook {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(5px);
+      border-radius: 20px;
+      padding: 20px 30px;
+      margin: 20px auto;
+      max-width: 500px;
+      text-align: left;
+    }
+
+    .guestbook h3 {
+      font-family: 'Fredoka One', cursive;
+      color: #ffff00;
+      text-shadow: 2px 2px 0 #ff0000;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .guestbook-entry {
+      color: white;
+      font-size: 0.95rem;
+      padding: 5px 0;
+      border-bottom: 1px dashed rgba(255,255,255,0.3);
+    }
+
+    .guestbook-entry .author {
+      color: #ffdd00;
+      font-weight: bold;
+    }
+
+    /* SPARKLE BORDER DIVIDER */
+    .sparkle-divider {
+      font-size: 1.5rem;
+      margin: 15px 0;
+      animation: dividerPulse 1s ease-in-out infinite alternate;
+    }
+
+    @keyframes dividerPulse {
+      0% { transform: scaleX(1); opacity: 0.7; }
+      100% { transform: scaleX(1.1); opacity: 1; }
+    }
+
+    /* PLAY BUTTON OVERLAY */
+    .play-overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: radial-gradient(circle, #1a0033, #000);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 99999;
+      cursor: pointer;
+      transition: opacity 0.5s ease;
+    }
+
+    .play-overlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .play-overlay h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: clamp(1.5rem, 5vw, 3rem);
+      color: #ff69b4;
+      text-shadow: 0 0 20px #ff69b4, 0 0 40px #ff1493;
+      margin-bottom: 30px;
+      animation: titleBounce 0.8s ease infinite alternate;
+    }
+
+    .play-btn {
+      font-family: 'Fredoka One', cursive;
+      font-size: 2rem;
+      padding: 25px 60px;
+      border: none;
+      border-radius: 50px;
+      background: linear-gradient(45deg, #ff1493, #ff69b4, #ff1493);
+      background-size: 200% 200%;
+      animation: btnGradient 2s ease infinite;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 0 40px rgba(255, 20, 147, 0.6);
+      transition: all 0.3s;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .play-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 60px rgba(255, 20, 147, 0.9);
+    }
+
+    .play-subtitle {
+      color: rgba(255,255,255,0.5);
+      margin-top: 15px;
+      font-size: 0.9rem;
+    }
+
+    /* ============ MOBILE FIXES ============ */
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+
+      .marquee-bar, .marquee-bar-bottom {
+        font-size: 14px;
+        padding: 6px 0;
+      }
+
+      .sun {
+        width: 80px;
+        height: 80px;
+      }
+
+      .sun::before {
+        font-size: 40px;
+      }
+
+      .title {
+        font-size: clamp(1.8rem, 10vw, 3rem);
+        text-shadow:
+          2px 2px 0 #ff0000,
+          4px 4px 0 #ff7700,
+          6px 6px 0 #ffff00;
+        letter-spacing: 1px;
+      }
+
+      .name {
+        font-size: clamp(1.8rem, 12vw, 3.5rem);
+      }
+
+      .message-box {
+        padding: 20px 16px;
+        border-radius: 20px;
+        margin: 15px 5px;
+      }
+
+      .message {
+        font-size: 1rem;
+        line-height: 1.5;
+      }
+
+      .cringe-quote {
+        font-size: 0.95rem;
+        padding: 10px 14px;
+        border-radius: 20px;
+        display: block;
+        margin: 12px 5px;
+      }
+
+      .love-btn {
+        font-size: 1.2rem;
+        padding: 16px 36px;
+      }
+
+      #loveExplosion {
+        font-size: 1.3rem !important;
+      }
+
+      .heart-ring {
+        width: 160px;
+        height: 160px;
+      }
+
+      .heart-ring span {
+        font-size: 24px;
+      }
+
+      .photo-frame {
+        width: 150px;
+        height: 150px;
+        font-size: 60px;
+      }
+
+      .under-construction {
+        font-size: 0.95rem;
+        flex-wrap: wrap;
+      }
+
+      .visitor-counter {
+        font-size: 0.8rem;
+        padding: 8px 14px;
+        max-width: 90vw;
+      }
+
+      .guestbook {
+        padding: 15px 16px;
+        margin: 15px 5px;
+      }
+
+      .guestbook-entry {
+        font-size: 0.85rem;
+      }
+
+      .sparkle-divider {
+        font-size: 1.1rem;
+        letter-spacing: -1px;
+      }
+
+      .dancing-text span {
+        font-size: 0.9rem;
+      }
+
+      .play-btn {
+        font-size: 1.5rem;
+        padding: 20px 45px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PLAY OVERLAY (needed for autoplay audio) -->
+  <div class="play-overlay" id="playOverlay">
+    <h1>A Special Message for Iqra...</h1>
+    <button class="play-btn" id="playBtn">Open Me 💌</button>
+    <p class="play-subtitle">(turn your volume up 🔊)</p>
+  </div>
+
+  <!-- EMOJI RAIN -->
+  <div class="emoji-rain" id="emojiRain"></div>
+
+  <!-- TOP MARQUEE -->
+  <div class="marquee-bar">
+    <div class="marquee-content">
+      💖✨ GOOD MORNING IQRA SHAKIR ✨💖 You are the SUNSHINE of my life ☀️🌈 I hope this BRIGHTENS your day 🌸💕 You're AMAZING and don't you FORGET it 💎🦋 GOOD MORNING IQRA SHAKIR 💖✨ Sending you ALL the love in the world 🌍❤️ Rise and SHINE beautiful ☀️🌺 💖✨
+    </div>
+  </div>
+
+  <!-- BOTTOM MARQUEE -->
+  <div class="marquee-bar-bottom">
+    <div class="marquee-content">
+      🌹 I LOVE YOU 🌹 GOOD MORNING 🌹 YOU'RE THE BEST 🌹 HAVE AN AMAZING DAY 🌹 YOU MAKE EVERYTHING BETTER 🌹 SENDING HUGS 🌹 I LOVE YOU 🌹 GOOD MORNING 🌹 SWEET DREAMS ARE MADE OF YOU 🌹
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div style="margin-top: 60px; margin-bottom: 60px;">
+
+    <!-- SUN -->
+    <div class="sun"></div>
+
+    <!-- TITLE -->
+    <div class="title">GOOD MORNING!!</div>
+
+    <!-- NAME -->
+    <div class="name">Iqra Shakir</div>
+
+    <div class="sparkle-divider">✨💖🌟💕✨🌈💗🌟💖✨</div>
+
+    <!-- CHEESY MESSAGE -->
+    <div class="message-box">
+      <div class="message">
+        If I could rearrange the alphabet, I'd put <b>U</b> and <b>I</b> together... wait actually I'd put <b>G</b> and <b>M</b> together because <b>Good Morning Iqra!!</b> 😂💕<br><br>
+        The sun woke up today and said <i>"dang, Iqra Shakir is already shining brighter than me"</i> 😤☀️
+      </div>
+    </div>
+
+    <div class="sparkle-divider">🦋💫🌸💫🦋💫🌸💫🦋</div>
+
+    <!-- PHOTO FRAME -->
+    <div class="photo-frame">🥰</div>
+    <p style="color: white; font-size: 0.9rem; opacity: 0.8; font-style: italic;">(imagine us here being cute)</p>
+
+    <!-- HEART RING -->
+    <div class="heart-ring" id="heartRing"></div>
+
+
+    <div class="sparkle-divider">🌺💝🌺💝🌺💝🌺💝🌺</div>
+
+    <!-- DANCING TEXT -->
+    <div class="dancing-text" id="dancingText"></div>
+
+    <!-- LOVE BUTTON -->
+    <button class="love-btn" id="loveBtn">Click for Extra Love 💝</button>
+    <div id="loveExplosion" style="font-size: 2rem; min-height: 50px;"></div>
+
+    <!-- UNDER CONSTRUCTION -->
+    <div class="under-construction">
+      🚧 This love is permanently under construction because it keeps growing 🚧
+    </div>
+
+    <!-- VISITOR COUNTER -->
+    <div class="visitor-counter" id="visitorCounter">
+      👁️ This page has been visited <span id="visitCount">0</span> times<br>
+      (and every single visit was me thinking about you)
+    </div>
+
+    <!-- GUESTBOOK -->
+    <div class="guestbook">
+      <h3>💌 Guestbook 💌</h3>
+      <div class="guestbook-entry"><span class="author">TheSun:</span> Bruh she outshines me every day smh ☀️</div>
+      <div class="guestbook-entry"><span class="author">CupidOfficial:</span> My work here is done 🏹💕</div>
+      <div class="guestbook-entry"><span class="author">TheAlarmClock:</span> She doesn't need me, she already wakes up glowing ✨</div>
+      <div class="guestbook-entry"><span class="author">TheMoon:</span> I stayed up all night just to make sure she had sweet dreams 🌙</div>
+    </div>
+
+    <div class="sparkle-divider">💌💘💌💘💌💘💌💘💌</div>
+
+  </div>
+
+  <script>
+    // ============ AUDIO ============
+    // Generate a cheesy chiptune melody using Web Audio API
+    const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    let musicStarted = false;
+
+    function playMelody() {
+      if (musicStarted) return;
+      musicStarted = true;
+
+      const melody = [
+        // "Here Comes the Sun" inspired happy melody
+        { note: 392.00, dur: 0.3 },  // G4
+        { note: 440.00, dur: 0.3 },  // A4
+        { note: 493.88, dur: 0.6 },  // B4
+        { note: 523.25, dur: 0.3 },  // C5
+        { note: 493.88, dur: 0.3 },  // B4
+        { note: 440.00, dur: 0.3 },  // A4
+        { note: 392.00, dur: 0.6 },  // G4
+        { note: 0, dur: 0.2 },       // rest
+        { note: 329.63, dur: 0.3 },  // E4
+        { note: 392.00, dur: 0.3 },  // G4
+        { note: 440.00, dur: 0.3 },  // A4
+        { note: 493.88, dur: 0.6 },  // B4
+        { note: 523.25, dur: 0.6 },  // C5
+        { note: 587.33, dur: 0.3 },  // D5
+        { note: 523.25, dur: 0.3 },  // C5
+        { note: 493.88, dur: 0.3 },  // B4
+        { note: 440.00, dur: 0.6 },  // A4
+        { note: 0, dur: 0.2 },       // rest
+        { note: 523.25, dur: 0.4 },  // C5
+        { note: 587.33, dur: 0.4 },  // D5
+        { note: 659.25, dur: 0.8 },  // E5
+        { note: 587.33, dur: 0.3 },  // D5
+        { note: 523.25, dur: 0.3 },  // C5
+        { note: 493.88, dur: 0.3 },  // B4
+        { note: 440.00, dur: 0.3 },  // A4
+        { note: 392.00, dur: 0.8 },  // G4
+      ];
+
+      function playSequence(startTime) {
+        let t = startTime;
+        melody.forEach(({ note, dur }) => {
+          if (note > 0) {
+            // Main oscillator
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'square';
+            osc.frequency.setValueAtTime(note, t);
+            gain.gain.setValueAtTime(0.08, t);
+            gain.gain.exponentialRampToValueAtTime(0.001, t + dur - 0.02);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(t);
+            osc.stop(t + dur);
+
+            // Harmony - a 5th above, quieter
+            const osc2 = audioCtx.createOscillator();
+            const gain2 = audioCtx.createGain();
+            osc2.type = 'triangle';
+            osc2.frequency.setValueAtTime(note * 1.5, t);
+            gain2.gain.setValueAtTime(0.03, t);
+            gain2.gain.exponentialRampToValueAtTime(0.001, t + dur - 0.02);
+            osc2.connect(gain2);
+            gain2.connect(audioCtx.destination);
+            osc2.start(t);
+            osc2.stop(t + dur);
+          }
+          t += dur;
+        });
+        return t;
+      }
+
+      // Loop the melody
+      let time = audioCtx.currentTime + 0.1;
+      function scheduleLoop() {
+        time = playSequence(time);
+        time += 0.5; // pause between loops
+        setTimeout(scheduleLoop, (time - audioCtx.currentTime - 1) * 1000);
+      }
+      scheduleLoop();
+    }
+
+    // ============ PLAY OVERLAY ============
+    document.getElementById('playBtn').addEventListener('click', () => {
+      const overlay = document.getElementById('playOverlay');
+      overlay.classList.add('hidden');
+      setTimeout(() => overlay.style.display = 'none', 500);
+      playMelody();
+    });
+
+    // ============ EMOJI RAIN ============
+    const emojis = ['💖', '✨', '🌸', '💕', '🌟', '💗', '🦋', '🌺', '💝', '☀️', '🌈', '💐', '🥰', '😘', '💌', '🧸'];
+    const emojiRain = document.getElementById('emojiRain');
+
+    function spawnEmoji() {
+      const el = document.createElement('div');
+      el.className = 'falling-emoji';
+      el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.animationDuration = (3 + Math.random() * 4) + 's';
+      el.style.fontSize = (20 + Math.random() * 25) + 'px';
+      emojiRain.appendChild(el);
+      setTimeout(() => el.remove(), 7000);
+    }
+
+    const isMobile = window.innerWidth <= 600;
+    setInterval(spawnEmoji, isMobile ? 600 : 300);
+
+    // ============ SPARKLE CURSOR/TOUCH TRAIL ============
+    const sparkles = ['✨', '💖', '⭐', '💕', '🌟'];
+    function createSparkle(x, y) {
+      const sparkle = document.createElement('div');
+      sparkle.className = 'sparkle';
+      sparkle.textContent = sparkles[Math.floor(Math.random() * sparkles.length)];
+      sparkle.style.left = x + 'px';
+      sparkle.style.top = y + 'px';
+      document.body.appendChild(sparkle);
+      setTimeout(() => sparkle.remove(), 800);
+    }
+
+    document.addEventListener('mousemove', (e) => {
+      if (Math.random() > 0.7) createSparkle(e.clientX, e.clientY);
+    });
+
+    document.addEventListener('touchmove', (e) => {
+      const touch = e.touches[0];
+      if (touch && Math.random() > 0.5) createSparkle(touch.clientX, touch.clientY);
+    }, { passive: true });
+
+    // ============ HEART RING ============
+    const heartRing = document.getElementById('heartRing');
+    const heartEmojis = ['❤️', '🧡', '💛', '💚', '💙', '💜', '🩷', '🤍'];
+    heartEmojis.forEach((h, i) => {
+      const span = document.createElement('span');
+      span.textContent = h;
+      const angle = (i / heartEmojis.length) * Math.PI * 2;
+      const radius = isMobile ? 60 : 80;
+      span.style.transform = `translate(${Math.cos(angle) * radius - 15}px, ${Math.sin(angle) * radius - 15}px)`;
+      heartRing.appendChild(span);
+    });
+
+    // ============ DANCING TEXT ============
+    const dancingTextEl = document.getElementById('dancingText');
+    const dancingStr = "Every morning with you is a blessing! 🌅💖";
+    dancingStr.split('').forEach((char, i) => {
+      const span = document.createElement('span');
+      span.textContent = char === ' ' ? '\u00A0' : char;
+      span.style.animationDelay = (i * 0.05) + 's';
+      span.style.color = `hsl(${(i * 15) % 360}, 100%, 75%)`;
+      dancingTextEl.appendChild(span);
+    });
+
+    // ============ LOVE BUTTON ============
+    let clickCount = 0;
+    const loveMessages = [
+      '💖💖💖 LOVE SENT!! 💖💖💖',
+      '🚀 LOVE LEVEL: MAXIMUM!! 🚀',
+      '⚡ LOVE OVERLOAD!! ⚡',
+      '🌈 YOU ARE MY RAINBOW!! 🌈',
+      '🔥 THIS LOVE IS ON FIRE!! 🔥',
+      '💎 YOU\'RE A GEM IQRA!! 💎',
+      '🎉 1000 HUGS DISPATCHED!! 🎉',
+      '🌍 LOVE YOU TO THE MOON AND BACK x1000!! 🌍',
+      '🧀 EXTRA CHEESE ACTIVATED!! 🧀',
+      '😤 TOO MUCH LOVE... CAN\'T CONTAIN IT!! 😤',
+    ];
+
+    document.getElementById('loveBtn').addEventListener('click', () => {
+      clickCount++;
+      const explosion = document.getElementById('loveExplosion');
+      explosion.textContent = loveMessages[clickCount % loveMessages.length];
+      explosion.style.animation = 'none';
+      explosion.offsetHeight; // reflow
+      explosion.style.animation = 'titleBounce 0.3s ease 3';
+
+      // Burst of emojis
+      for (let i = 0; i < 15; i++) {
+        setTimeout(spawnEmoji, i * 50);
+      }
+    });
+
+    // ============ FAKE VISITOR COUNTER ============
+    let visits = parseInt(localStorage.getItem('iqraVisits') || '0') + 1;
+    localStorage.setItem('iqraVisits', visits);
+    const counterEl = document.getElementById('visitCount');
+    let displayCount = 0;
+    const countInterval = setInterval(() => {
+      displayCount += Math.ceil(visits / 30);
+      if (displayCount >= visits) {
+        displayCount = visits;
+        clearInterval(countInterval);
+      }
+      counterEl.textContent = displayCount;
+    }, 30);
+  </script>
+</body>
+</html>
